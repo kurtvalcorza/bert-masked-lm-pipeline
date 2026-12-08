@@ -7,7 +7,7 @@
 - Local snapshot: `weights/bert-base-uncased/` with `dimer-base-manifest.json` (8 files, per-file bytes + SHA-256, `totalBytes` 441170446); the Git repository does not vendor the checkpoint.
 - Load-time check: `stage_missing_files()` then `verify_snapshot()` in `src/bert_masked_lm_pipeline/pipeline.py` — the first refuses a manifest naming another model or revision and fetches only missing manifest entries when `allow_download=True`; the second re-hashes every manifest entry and refuses on any mismatch.
 - DIMER hosting: Apache-2.0 permits use, modification, distribution and commercial use subject to the license and notice requirements; DIMER may mirror the pinned checkpoint in its model store under the upstream license.
-- Loader trust boundary: `transformers==4.57.6` built-in `BertForMaskedLM` + `AutoTokenizer`, `trust_remote_code=False`, `local_files_only=True` from the snapshot directory; the checkpoint's pooler and next-sentence-prediction weights are not loaded. Hub download is opt-in and pinned to the revision above.
+- Loader trust boundary: `transformers==5.20.2` built-in `BertForMaskedLM` + `AutoTokenizer`, `trust_remote_code=False`, `local_files_only=True` from the snapshot directory; the checkpoint's pooler and next-sentence-prediction weights are not loaded. Hub download is opt-in and pinned to the revision above.
 
 ## Adaptation corpus (tutorial data, not weights)
 
