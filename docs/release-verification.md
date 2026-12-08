@@ -96,7 +96,7 @@ Before changing the registry status from `Candidate` to `Release-grade`:
    `EPOCHS = 2`, `LEARNING_RATE = 5e-5`, `BATCH_SIZE = 8`, `TRAINABLE_LAYERS = 4`);
 4. verify that Section 1 reports `NOTEBOOK_SOURCE.repository_revision` equal to the revision recorded in
    `metadata.dimer.generated_from` and that the installed core package versions equal the inline `PINS`
-   (= `pyproject.toml`): `torch==2.14.0`, `transformers==4.57.6`, `tokenizers==0.22.2`, `huggingface-hub==0.36.2`,
+   (= `pyproject.toml`): `torch==2.14.0`, `transformers==5.20.2`, `tokenizers==0.23.3`, `huggingface-hub==1.32.0`,
    `safetensors==0.8.0`, `numpy==2.5.3`, imported in the isolated Python 3.12.12, and that the run completed in **one
    pass** with no restart and no error in any cell (a run that needs a restart is recorded, but not as a `Run all`
    PASS);
